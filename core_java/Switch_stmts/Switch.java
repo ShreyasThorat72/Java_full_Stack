@@ -2,7 +2,7 @@ class Switch
 {
     public static void main(String args[])
 {
-    int n=2;
+    int n=2 ;
 
     switch(n)
     {
