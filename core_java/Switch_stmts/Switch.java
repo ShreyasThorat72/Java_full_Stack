@@ -7,7 +7,7 @@ class Switch
     switch(n)
     {
         case 1:
-            System.out.println("monday");
+            System.out.println("monday is second day of week");
             break;
         case 2:
             System.out.println("tuesday");
