@@ -1,4 +1,4 @@
-class mutable
+class imutable
 {
     public static void main(String[] args) {
         
