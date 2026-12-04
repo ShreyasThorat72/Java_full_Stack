@@ -12,6 +12,9 @@ class Switch
         case 2:
             System.out.println("tuesday");
             break;
+        case 3:
+            System.out.println("Shreyas is GOAT");
+            break;
     }
 }
 
