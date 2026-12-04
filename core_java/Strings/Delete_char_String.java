@@ -7,5 +7,7 @@ class Delete_char_String
         s.deleteCharAt(7);
 
         System.out.println(s);
+
+        
     }
 }
