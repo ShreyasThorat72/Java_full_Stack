@@ -13,7 +13,7 @@ class Main
     public static void main(String[] args) {
         
         int n1=5;
-        int n2=4;
+        int n2=9;
 
         calculator c =new calculator();
         c.add(n1,n2);
