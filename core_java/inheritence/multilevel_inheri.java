@@ -18,7 +18,7 @@ class Maruti extends Car{
 class Maruti_800 extends Maruti{
     void speed()
     {
-        System.out.println("kkkk");
+        System.out.println("kkkk22");
     }
 }
 class multilevel_inheri
