@@ -5,6 +5,6 @@ class Char_at_index_String
 
         char c=s.charAt(4);
 
-        System.out.println(c);
+        System.out.println(     c);
     }
 }
