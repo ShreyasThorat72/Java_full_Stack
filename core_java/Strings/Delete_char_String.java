@@ -2,7 +2,7 @@ class Delete_char_String
 {
     public static void main(String[] args) {
         
-        StringBuilder s=new StringBuilder("Shreyash");
+        StringBuilder s=new StringBuilder("Shreyash ");
 
         s.deleteCharAt(7);
 
