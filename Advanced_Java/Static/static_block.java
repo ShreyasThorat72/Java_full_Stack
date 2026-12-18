@@ -3,7 +3,7 @@ class smartphone
     static String ram;
     static 
     {
-        ram="24gb";
+        ram="24gb"; 
     }
 }
 
